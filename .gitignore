@@ -1,8 +1,22 @@
 
+# Python virtual environments
 .env/
 .env
-.vscode/
+.my env/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# API keys
+.env
+.streamlit/secrets.toml
+
+# Qdrant database
 qdrant_db/
+
+# Lock files
 *.lock
+

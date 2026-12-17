@@ -50,3 +50,4 @@ if st.button("Ask") and query:
         with st.expander("View Retrieved Hybrid Chunks"):
             for i, doc in enumerate(relevant_docs, 1):
                 st.markdown(f"**Chunk {i}:** {doc.page_content}")
+                
