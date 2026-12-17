@@ -1,0 +1,8 @@
+
+.env/
+.env
+.vscode/
+__pycache__/
+*.pyc
+qdrant_db/
+*.lock
